@@ -56,7 +56,7 @@ MAIN_MENU() {
     # insert appointment
     INSERT_APPOINTMENT_RESULT=$($PSQL "INSERT INTO appointments(time,customer_id,service_id) VALUES('$SERVICE_TIME',$CUSTOMER_ID,$SERVICE_ID_SELECTED)")
     
-    echo -e "\nI have you put down for a $(echo $SERVICE_NAME | sed 's/^ *//g') at $SERVICE_TIME, $(echo $CUSTOMER_NAME | sed 's/^ *//g')."
+    echo -e "\nI have put you down for a $(echo $SERVICE_NAME | sed 's/^ *//g') at $SERVICE_TIME, $(echo $CUSTOMER_NAME | sed 's/^ *//g')."
   fi
 }
 
